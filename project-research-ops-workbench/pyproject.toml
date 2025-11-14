@@ -1,0 +1,24 @@
+[project]
+name = "project_research_ops_workbench"
+version = "0.1.0"
+description = "Docs RAG Assistant + Pinecone + Streamlit dashboard for uploading PDFs/URLs, running ingestion, and chatting with citations + memory."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.5",
+"langgraph>=1.0.3",
+"langchain-openai>=1.0.2",
+"langchain-community>=0.3.29",
+"langchain-pinecone>=0.2.13",
+"langchain-tavily>=0.2.13",
+"tavily-python>=0.7.13",
+"pinecone-client>=5.0.1",
+"streamlit>=1.40.0",
+"fastapi>=0.115.0",
+"uvicorn>=0.32.0",
+"python-dotenv>=1.0.1"
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

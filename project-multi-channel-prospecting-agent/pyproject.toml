@@ -1,0 +1,22 @@
+[project]
+name = "project_multi_channel_prospecting_agent"
+version = "0.1.0"
+description = "Extends the Ice Breaker agent to ingest LinkedIn/Twitter/website intel, enrich with Tavily, and craft outreach cadences across email + social."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.5",
+"langgraph>=1.0.3",
+"langchain-openai>=1.0.2",
+"langchain-community>=0.3.29",
+"langchain-tavily>=0.2.13",
+"tavily-python>=0.7.13",
+"python-dotenv>=1.0.1",
+"pydantic>=2.7.0",
+"httpx>=0.28.1",
+"pandas>=2.3.3"
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

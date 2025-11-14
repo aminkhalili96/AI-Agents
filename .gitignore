@@ -1,0 +1,13 @@
+# macOS cruft
+.DS_Store
+
+# Virtualenvs / env files
+.env
+*.env
+.venv
+
+# Python cache
+__pycache__/
+
+# Vector store artifacts created during practice
+projects/06-chat-with-your-pdf/faiss_index_react/

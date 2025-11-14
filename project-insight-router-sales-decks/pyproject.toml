@@ -1,0 +1,22 @@
+[project]
+name = "project_insight_router_sales_decks"
+version = "0.1.0"
+description = "Router agent that can answer questions about PDF decks (FAISS) and accompanying CSV metrics via Python/CSV tools."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.5",
+"langgraph>=1.0.3",
+"langchain-openai>=1.0.2",
+"langchain-community>=0.3.29",
+"faiss-cpu>=1.12.0",
+"pandas>=2.3.3",
+"pypdf>=6.0.0",
+"python-dotenv>=1.0.1",
+"fastapi>=0.115.0",
+"uvicorn>=0.32.0"
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

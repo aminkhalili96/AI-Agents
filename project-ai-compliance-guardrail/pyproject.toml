@@ -1,0 +1,22 @@
+[project]
+name = "project_ai_compliance_guardrail"
+version = "0.1.0"
+description = "Agent that reviews LLM outputs with LangGraph reflexive steps, external search validation, and final allow/deny decisions with explanations."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.5",
+"langgraph>=1.0.3",
+"langchain-openai>=1.0.2",
+"langchain-community>=0.3.29",
+"langchain-tavily>=0.2.13",
+"tavily-python>=0.7.13",
+"python-dotenv>=1.0.1",
+"pydantic>=2.7.0",
+"fastapi>=0.115.0",
+"uvicorn>=0.32.0"
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

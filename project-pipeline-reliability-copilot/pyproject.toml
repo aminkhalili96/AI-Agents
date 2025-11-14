@@ -1,0 +1,23 @@
+[project]
+name = "project_pipeline_reliability_copilot"
+version = "0.1.0"
+description = "LangGraph-driven watchdog that monitors an existing RAG/chatbot pipeline, reruns Tavily fact checks, critiques answers with Reflexion loops, and emits typed remediation tasks."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.0.5",
+"langgraph>=1.0.3",
+"langchain-openai>=1.0.2",
+"langchain-community>=0.3.29",
+"langchain-tavily>=0.2.13",
+"tavily-python>=0.7.13",
+"langchainhub>=0.1.21",
+"python-dotenv>=1.0.1",
+"pydantic>=2.7.0",
+"rich>=13.7.0",
+"typer>=0.12.0"
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
